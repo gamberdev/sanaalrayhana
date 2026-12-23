@@ -1,7 +1,6 @@
 import { useSuspenseQuery } from "@tanstack/react-query";
 import { BadgeCheck, Mail, MapPin, Phone } from "lucide-react";
 
-import { licensedActivities } from "@/content/general";
 import type { StaticPath } from "@/lib/i18n";
 import { siteConfigQuery } from "@/lib/site-query";
 
@@ -79,13 +78,6 @@ export function Footer() {
                 <span dir="ltr">{b.registrationNumber}</span>
               </li>
             )}
-            {licensedActivities
-              .filter((a) => a.code !== "620216")
-              .map((a) => (
-                <li key={a.code}>
-                  <span dir="ltr">{a.code}</span> · {tl(a.name)}
-                </li>
-              ))}
             {(city || address) && (
               <li className="flex items-start gap-2">
                 <MapPin className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
