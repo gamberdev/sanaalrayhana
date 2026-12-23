@@ -1,5 +1,6 @@
 import { createClient } from "@supabase/supabase-js";
 
+import { supabaseAdmin } from "@/integrations/supabase/client.server";
 import type { Database } from "@/integrations/supabase/types";
 
 import { FALLBACK_SITE_CONFIG, type SiteConfig } from "./site-types";
@@ -23,7 +24,14 @@ export async function fetchSiteConfig(): Promise<SiteConfig> {
   try {
     const db = publicClient();
     const [business, plans, cert, meta] = await Promise.all([
-      db.from("business_settings").select("*").limit(1).maybeSingle(),
+      // Not publicly readable: read on the server and return only the fields the site shows.
+      supabaseAdmin
+        .from("business_settings")
+        .select(
+          "legal_name_ar,name_en,registration_number,registration_label_confirmed,address_ar,address_en,city_ar,city_en,phone,whatsapp,whatsapp_verified,email,working_hours_ar,working_hours_en",
+        )
+        .limit(1)
+        .maybeSingle(),
       db
         .from("plans")
         .select(
