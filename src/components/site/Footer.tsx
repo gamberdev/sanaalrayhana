@@ -73,7 +73,7 @@ export function Footer() {
             <li className="text-navy-foreground">{lang === "ar" ? b.legalNameAr : b.nameEn}</li>
             {b.registrationNumber && (
               <li>
-                {b.registrationLabelConfirmed ? t("السجل التجاري", "Commercial registration") : t("رقم التسجيل", "Registration no.")}:{" "}
+                {t("السجل التجاري", "Commercial registration")}:{" "}
                 <span dir="ltr">{b.registrationNumber}</span>
               </li>
             )}
