@@ -15,6 +15,7 @@ import { submitQuoteRequest } from "@/lib/leads.functions";
 import { CUSTOM_PLAN, formatSar, recommendPlan } from "@/lib/plans";
 import { siteConfigQuery } from "@/lib/site-query";
 
+import { ContactTimePicker } from "./ContactTimePicker";
 import { LLink } from "./LLink";
 import { useT } from "./useT";
 
@@ -235,7 +236,7 @@ export function QuoteWizard() {
           </div>
           <div className="grid gap-2 sm:col-span-2">
             <Label htmlFor="q-time">{t("الوقت المفضل للتواصل (اختياري)", "Preferred contact time (optional)")}</Label>
-            <Input id="q-time" value={f.preferredContactTime} onChange={set("preferredContactTime")} maxLength={150} />
+            <ContactTimePicker id="q-time" value={f.preferredContactTime} onChange={(v) => setF((p) => ({ ...p, preferredContactTime: v }))} />
           </div>
           <div className="grid gap-2 sm:col-span-2">
             <Label htmlFor="q-pain">{t("المشكلات التقنية الحالية (اختياري)", "Current technical problems (optional)")}</Label>

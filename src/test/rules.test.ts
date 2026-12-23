@@ -46,3 +46,20 @@ describe("price formatting", () => {
     expect(formatSar(129900, "en")).toBe("1,299");
   });
 });
+
+import { CONTACT_TIME_SLOTS, formatContactTime, parseContactTime } from "@/lib/contact-time";
+
+describe("preferred contact time", () => {
+  it("offers half-hour slots from 9:00 to 18:00", () => {
+    expect(CONTACT_TIME_SLOTS[0]).toBe("09:00");
+    expect(CONTACT_TIME_SLOTS[1]).toBe("09:30");
+    expect(CONTACT_TIME_SLOTS.at(-1)).toBe("18:00");
+  });
+  it("stores the chosen day and time and reads them back", () => {
+    const stored = formatContactTime(new Date(2026, 11, 24), "10:30");
+    expect(stored).toBe("2026-12-24 10:30");
+    const back = parseContactTime(stored);
+    expect(back.time).toBe("10:30");
+    expect(back.date?.getDate()).toBe(24);
+  });
+});
