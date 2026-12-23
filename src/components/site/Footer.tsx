@@ -18,7 +18,6 @@ const links: { to: StaticPath; ar: string; en: string }[] = [
   { to: "/services", ar: "الخدمات", en: "Services" },
   { to: "/packages", ar: "الباقات", en: "Packages" },
   { to: "/industries", ar: "القطاعات", en: "Industries" },
-  { to: "/founder", ar: "المؤسس", en: "Founder" },
   { to: "/faq", ar: "الأسئلة الشائعة", en: "FAQ" },
   { to: "/contact", ar: "تواصل معنا", en: "Contact" },
 ];
