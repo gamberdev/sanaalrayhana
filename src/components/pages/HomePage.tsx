@@ -9,7 +9,7 @@ import { PlansGrid } from "@/components/site/PlansGrid";
 import { RoiCalculator } from "@/components/site/RoiCalculator";
 import { useT } from "@/components/site/useT";
 import { Button } from "@/components/ui/button";
-import { faqs, founder, howItWorks, painPoints, whyUs } from "@/content/general";
+import { faqs, howItWorks, painPoints, whyUs } from "@/content/general";
 import { industries } from "@/content/industries";
 import { findService, services } from "@/content/services";
 import { siteConfigQuery } from "@/lib/site-query";
@@ -158,27 +158,6 @@ export function HomePage() {
           title={t("كم يكلفك التعطل التقني؟", "What does IT downtime cost you?")}
         />
         <RoiCalculator />
-      </Section>
-
-      <Section tone="card">
-        <div className="grid gap-8 lg:grid-cols-[1fr_1.4fr] lg:items-center">
-          <div>
-            <p className="mb-3 text-sm font-semibold text-primary">{tl(founder.role)}</p>
-            <h2 className="text-3xl font-bold text-navy">{tl(founder.name)}</h2>
-            <p className="mt-4 leading-relaxed text-muted-foreground">{tl(founder.summary)}</p>
-            <LLink to="/founder" className="mt-5 inline-flex items-center gap-1.5 font-semibold text-primary hover:underline">
-              {t("الملف المهني", "Professional profile")}
-              <Arrow />
-            </LLink>
-          </div>
-          <ul className="flex flex-wrap gap-3">
-            {founder.pillars.map((p) => (
-              <li key={p.en} className="rounded-full border border-border bg-background px-5 py-2.5 text-sm font-medium text-navy">
-                {tl(p)}
-              </li>
-            ))}
-          </ul>
-        </div>
       </Section>
 
       <Section>
