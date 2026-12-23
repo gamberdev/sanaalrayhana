@@ -129,7 +129,7 @@ export function Footer() {
             {t("جميع الحقوق محفوظة.", "All rights reserved.")}
           </span>
           <LLink to="/verification" className="hover:text-navy-foreground">
-            {t("حالة توثيق التجارة الإلكترونية", "E-commerce verification status")}
+            {t("توثيق التجارة الإلكترونية", "E-commerce verification status")}
           </LLink>
         </div>
       </div>
