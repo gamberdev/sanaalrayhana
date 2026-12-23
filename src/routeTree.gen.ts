@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as ExperienceRouteImport } from './routes/experience'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as FounderRouteImport } from './routes/founder'
 import { Route as PackagesRouteImport } from './routes/packages'
@@ -25,6 +26,7 @@ import { Route as VerificationRouteImport } from './routes/verification'
 import { Route as EnIndexRouteImport } from './routes/en.index'
 import { Route as EnAboutRouteImport } from './routes/en.about'
 import { Route as EnContactRouteImport } from './routes/en.contact'
+import { Route as EnExperienceRouteImport } from './routes/en.experience'
 import { Route as EnFaqRouteImport } from './routes/en.faq'
 import { Route as EnFounderRouteImport } from './routes/en.founder'
 import { Route as EnPackagesRouteImport } from './routes/en.packages'
@@ -57,6 +59,11 @@ const AboutRoute = AboutRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExperienceRoute = ExperienceRouteImport.update({
+  id: '/experience',
+  path: '/experience',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FaqRoute = FaqRouteImport.update({
@@ -122,6 +129,11 @@ const EnAboutRoute = EnAboutRouteImport.update({
 const EnContactRoute = EnContactRouteImport.update({
   id: '/en/contact',
   path: '/en/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnExperienceRoute = EnExperienceRouteImport.update({
+  id: '/en/experience',
+  path: '/en/experience',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EnFaqRoute = EnFaqRouteImport.update({
@@ -219,6 +231,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/experience': typeof ExperienceRoute
   '/faq': typeof FaqRoute
   '/founder': typeof FounderRoute
   '/packages': typeof PackagesRoute
@@ -231,6 +244,7 @@ export interface FileRoutesByFullPath {
   '/verification': typeof VerificationRoute
   '/en/about': typeof EnAboutRoute
   '/en/contact': typeof EnContactRoute
+  '/en/experience': typeof EnExperienceRoute
   '/en/faq': typeof EnFaqRoute
   '/en/founder': typeof EnFounderRoute
   '/en/packages': typeof EnPackagesRoute
@@ -255,6 +269,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/experience': typeof ExperienceRoute
   '/faq': typeof FaqRoute
   '/founder': typeof FounderRoute
   '/packages': typeof PackagesRoute
@@ -267,6 +282,7 @@ export interface FileRoutesByTo {
   '/verification': typeof VerificationRoute
   '/en/about': typeof EnAboutRoute
   '/en/contact': typeof EnContactRoute
+  '/en/experience': typeof EnExperienceRoute
   '/en/faq': typeof EnFaqRoute
   '/en/founder': typeof EnFounderRoute
   '/en/packages': typeof EnPackagesRoute
@@ -292,6 +308,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/contact': typeof ContactRoute
+  '/experience': typeof ExperienceRoute
   '/faq': typeof FaqRoute
   '/founder': typeof FounderRoute
   '/packages': typeof PackagesRoute
@@ -304,6 +321,7 @@ export interface FileRoutesById {
   '/verification': typeof VerificationRoute
   '/en/about': typeof EnAboutRoute
   '/en/contact': typeof EnContactRoute
+  '/en/experience': typeof EnExperienceRoute
   '/en/faq': typeof EnFaqRoute
   '/en/founder': typeof EnFounderRoute
   '/en/packages': typeof EnPackagesRoute
@@ -330,6 +348,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/contact'
+    | '/experience'
     | '/faq'
     | '/founder'
     | '/packages'
@@ -342,6 +361,7 @@ export interface FileRouteTypes {
     | '/verification'
     | '/en/about'
     | '/en/contact'
+    | '/en/experience'
     | '/en/faq'
     | '/en/founder'
     | '/en/packages'
@@ -366,6 +386,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/contact'
+    | '/experience'
     | '/faq'
     | '/founder'
     | '/packages'
@@ -378,6 +399,7 @@ export interface FileRouteTypes {
     | '/verification'
     | '/en/about'
     | '/en/contact'
+    | '/en/experience'
     | '/en/faq'
     | '/en/founder'
     | '/en/packages'
@@ -402,6 +424,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/contact'
+    | '/experience'
     | '/faq'
     | '/founder'
     | '/packages'
@@ -414,6 +437,7 @@ export interface FileRouteTypes {
     | '/verification'
     | '/en/about'
     | '/en/contact'
+    | '/en/experience'
     | '/en/faq'
     | '/en/founder'
     | '/en/packages'
@@ -439,6 +463,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   ContactRoute: typeof ContactRoute
+  ExperienceRoute: typeof ExperienceRoute
   FaqRoute: typeof FaqRoute
   FounderRoute: typeof FounderRoute
   PackagesRoute: typeof PackagesRoute
@@ -451,6 +476,7 @@ export interface RootRouteChildren {
   VerificationRoute: typeof VerificationRoute
   EnAboutRoute: typeof EnAboutRoute
   EnContactRoute: typeof EnContactRoute
+  EnExperienceRoute: typeof EnExperienceRoute
   EnFaqRoute: typeof EnFaqRoute
   EnFounderRoute: typeof EnFounderRoute
   EnPackagesRoute: typeof EnPackagesRoute
@@ -493,6 +519,13 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/experience': {
+      id: '/experience'
+      path: '/experience'
+      fullPath: '/experience'
+      preLoaderRoute: typeof ExperienceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/faq': {
@@ -584,6 +617,13 @@ declare module '@tanstack/react-router' {
       path: '/en/contact'
       fullPath: '/en/contact'
       preLoaderRoute: typeof EnContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/experience': {
+      id: '/en/experience'
+      path: '/en/experience'
+      fullPath: '/en/experience'
+      preLoaderRoute: typeof EnExperienceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/en/faq': {
@@ -719,6 +759,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   ContactRoute: ContactRoute,
+  ExperienceRoute: ExperienceRoute,
   FaqRoute: FaqRoute,
   FounderRoute: FounderRoute,
   PackagesRoute: PackagesRoute,
@@ -731,6 +772,7 @@ const rootRouteChildren: RootRouteChildren = {
   VerificationRoute: VerificationRoute,
   EnAboutRoute: EnAboutRoute,
   EnContactRoute: EnContactRoute,
+  EnExperienceRoute: EnExperienceRoute,
   EnFaqRoute: EnFaqRoute,
   EnFounderRoute: EnFounderRoute,
   EnPackagesRoute: EnPackagesRoute,

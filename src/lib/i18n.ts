@@ -11,7 +11,7 @@ export type StaticPath =
   | "/request-quote"
   | "/roi-calculator"
   | "/about"
-  | "/founder"
+  | "/experience"
   | "/faq"
   | "/contact"
   | "/privacy"

@@ -1,9 +1,8 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
-import { FounderPage } from "@/components/pages/SimplePages";
-import { pageHead } from "@/lib/seo";
-
+// Old address of the experience page: kept as a permanent redirect.
 export const Route = createFileRoute("/founder")({
-  head: () => (pageHead("/founder", "ar")),
-  component: FounderPage,
+  beforeLoad: () => {
+    throw redirect({ to: "/experience", statusCode: 301 });
+  },
 });
