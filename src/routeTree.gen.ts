@@ -10,33 +10,466 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as FaqRouteImport } from './routes/faq'
+import { Route as FounderRouteImport } from './routes/founder'
+import { Route as PackagesRouteImport } from './routes/packages'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as RefundPolicyRouteImport } from './routes/refund-policy'
+import { Route as RequestQuoteRouteImport } from './routes/request-quote'
+import { Route as RoiCalculatorRouteImport } from './routes/roi-calculator'
+import { Route as SubscriptionPolicyRouteImport } from './routes/subscription-policy'
+import { Route as TermsRouteImport } from './routes/terms'
+import { Route as VerificationRouteImport } from './routes/verification'
+import { Route as EnIndexRouteImport } from './routes/en.index'
+import { Route as EnAboutRouteImport } from './routes/en.about'
+import { Route as EnContactRouteImport } from './routes/en.contact'
+import { Route as EnFaqRouteImport } from './routes/en.faq'
+import { Route as EnFounderRouteImport } from './routes/en.founder'
+import { Route as EnPackagesRouteImport } from './routes/en.packages'
+import { Route as EnPrivacyRouteImport } from './routes/en.privacy'
+import { Route as EnRefundPolicyRouteImport } from './routes/en.refund-policy'
+import { Route as EnRequestQuoteRouteImport } from './routes/en.request-quote'
+import { Route as EnRoiCalculatorRouteImport } from './routes/en.roi-calculator'
+import { Route as EnSubscriptionPolicyRouteImport } from './routes/en.subscription-policy'
+import { Route as EnTermsRouteImport } from './routes/en.terms'
+import { Route as EnVerificationRouteImport } from './routes/en.verification'
+import { Route as IndustriesIndexRouteImport } from './routes/industries.index'
+import { Route as IndustriesSlugRouteImport } from './routes/industries.$slug'
+import { Route as ServicesIndexRouteImport } from './routes/services.index'
+import { Route as ServicesSlugRouteImport } from './routes/services.$slug'
+import { Route as EnIndustriesIndexRouteImport } from './routes/en.industries.index'
+import { Route as EnIndustriesSlugRouteImport } from './routes/en.industries.$slug'
+import { Route as EnServicesIndexRouteImport } from './routes/en.services.index'
+import { Route as EnServicesSlugRouteImport } from './routes/en.services.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FounderRoute = FounderRouteImport.update({
+  id: '/founder',
+  path: '/founder',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PackagesRoute = PackagesRouteImport.update({
+  id: '/packages',
+  path: '/packages',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RefundPolicyRoute = RefundPolicyRouteImport.update({
+  id: '/refund-policy',
+  path: '/refund-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RequestQuoteRoute = RequestQuoteRouteImport.update({
+  id: '/request-quote',
+  path: '/request-quote',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RoiCalculatorRoute = RoiCalculatorRouteImport.update({
+  id: '/roi-calculator',
+  path: '/roi-calculator',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SubscriptionPolicyRoute = SubscriptionPolicyRouteImport.update({
+  id: '/subscription-policy',
+  path: '/subscription-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VerificationRoute = VerificationRouteImport.update({
+  id: '/verification',
+  path: '/verification',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnIndexRoute = EnIndexRouteImport.update({
+  id: '/en/',
+  path: '/en/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnAboutRoute = EnAboutRouteImport.update({
+  id: '/en/about',
+  path: '/en/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnContactRoute = EnContactRouteImport.update({
+  id: '/en/contact',
+  path: '/en/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnFaqRoute = EnFaqRouteImport.update({
+  id: '/en/faq',
+  path: '/en/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnFounderRoute = EnFounderRouteImport.update({
+  id: '/en/founder',
+  path: '/en/founder',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnPackagesRoute = EnPackagesRouteImport.update({
+  id: '/en/packages',
+  path: '/en/packages',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnPrivacyRoute = EnPrivacyRouteImport.update({
+  id: '/en/privacy',
+  path: '/en/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnRefundPolicyRoute = EnRefundPolicyRouteImport.update({
+  id: '/en/refund-policy',
+  path: '/en/refund-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnRequestQuoteRoute = EnRequestQuoteRouteImport.update({
+  id: '/en/request-quote',
+  path: '/en/request-quote',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnRoiCalculatorRoute = EnRoiCalculatorRouteImport.update({
+  id: '/en/roi-calculator',
+  path: '/en/roi-calculator',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnSubscriptionPolicyRoute = EnSubscriptionPolicyRouteImport.update({
+  id: '/en/subscription-policy',
+  path: '/en/subscription-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnTermsRoute = EnTermsRouteImport.update({
+  id: '/en/terms',
+  path: '/en/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnVerificationRoute = EnVerificationRouteImport.update({
+  id: '/en/verification',
+  path: '/en/verification',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndustriesIndexRoute = IndustriesIndexRouteImport.update({
+  id: '/industries/',
+  path: '/industries/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndustriesSlugRoute = IndustriesSlugRouteImport.update({
+  id: '/industries/$slug',
+  path: '/industries/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesIndexRoute = ServicesIndexRouteImport.update({
+  id: '/services/',
+  path: '/services/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesSlugRoute = ServicesSlugRouteImport.update({
+  id: '/services/$slug',
+  path: '/services/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnIndustriesIndexRoute = EnIndustriesIndexRouteImport.update({
+  id: '/en/industries/',
+  path: '/en/industries/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnIndustriesSlugRoute = EnIndustriesSlugRouteImport.update({
+  id: '/en/industries/$slug',
+  path: '/en/industries/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnServicesIndexRoute = EnServicesIndexRouteImport.update({
+  id: '/en/services/',
+  path: '/en/services/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnServicesSlugRoute = EnServicesSlugRouteImport.update({
+  id: '/en/services/$slug',
+  path: '/en/services/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
+  '/founder': typeof FounderRoute
+  '/packages': typeof PackagesRoute
+  '/privacy': typeof PrivacyRoute
+  '/refund-policy': typeof RefundPolicyRoute
+  '/request-quote': typeof RequestQuoteRoute
+  '/roi-calculator': typeof RoiCalculatorRoute
+  '/subscription-policy': typeof SubscriptionPolicyRoute
+  '/terms': typeof TermsRoute
+  '/verification': typeof VerificationRoute
+  '/en/about': typeof EnAboutRoute
+  '/en/contact': typeof EnContactRoute
+  '/en/faq': typeof EnFaqRoute
+  '/en/founder': typeof EnFounderRoute
+  '/en/packages': typeof EnPackagesRoute
+  '/en/privacy': typeof EnPrivacyRoute
+  '/en/refund-policy': typeof EnRefundPolicyRoute
+  '/en/request-quote': typeof EnRequestQuoteRoute
+  '/en/roi-calculator': typeof EnRoiCalculatorRoute
+  '/en/subscription-policy': typeof EnSubscriptionPolicyRoute
+  '/en/terms': typeof EnTermsRoute
+  '/en/verification': typeof EnVerificationRoute
+  '/industries/$slug': typeof IndustriesSlugRoute
+  '/services/$slug': typeof ServicesSlugRoute
+  '/en/': typeof EnIndexRoute
+  '/industries/': typeof IndustriesIndexRoute
+  '/services/': typeof ServicesIndexRoute
+  '/en/industries/$slug': typeof EnIndustriesSlugRoute
+  '/en/services/$slug': typeof EnServicesSlugRoute
+  '/en/industries/': typeof EnIndustriesIndexRoute
+  '/en/services/': typeof EnServicesIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
+  '/founder': typeof FounderRoute
+  '/packages': typeof PackagesRoute
+  '/privacy': typeof PrivacyRoute
+  '/refund-policy': typeof RefundPolicyRoute
+  '/request-quote': typeof RequestQuoteRoute
+  '/roi-calculator': typeof RoiCalculatorRoute
+  '/subscription-policy': typeof SubscriptionPolicyRoute
+  '/terms': typeof TermsRoute
+  '/verification': typeof VerificationRoute
+  '/en/about': typeof EnAboutRoute
+  '/en/contact': typeof EnContactRoute
+  '/en/faq': typeof EnFaqRoute
+  '/en/founder': typeof EnFounderRoute
+  '/en/packages': typeof EnPackagesRoute
+  '/en/privacy': typeof EnPrivacyRoute
+  '/en/refund-policy': typeof EnRefundPolicyRoute
+  '/en/request-quote': typeof EnRequestQuoteRoute
+  '/en/roi-calculator': typeof EnRoiCalculatorRoute
+  '/en/subscription-policy': typeof EnSubscriptionPolicyRoute
+  '/en/terms': typeof EnTermsRoute
+  '/en/verification': typeof EnVerificationRoute
+  '/industries/$slug': typeof IndustriesSlugRoute
+  '/services/$slug': typeof ServicesSlugRoute
+  '/en': typeof EnIndexRoute
+  '/industries': typeof IndustriesIndexRoute
+  '/services': typeof ServicesIndexRoute
+  '/en/industries/$slug': typeof EnIndustriesSlugRoute
+  '/en/services/$slug': typeof EnServicesSlugRoute
+  '/en/industries': typeof EnIndustriesIndexRoute
+  '/en/services': typeof EnServicesIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/faq': typeof FaqRoute
+  '/founder': typeof FounderRoute
+  '/packages': typeof PackagesRoute
+  '/privacy': typeof PrivacyRoute
+  '/refund-policy': typeof RefundPolicyRoute
+  '/request-quote': typeof RequestQuoteRoute
+  '/roi-calculator': typeof RoiCalculatorRoute
+  '/subscription-policy': typeof SubscriptionPolicyRoute
+  '/terms': typeof TermsRoute
+  '/verification': typeof VerificationRoute
+  '/en/about': typeof EnAboutRoute
+  '/en/contact': typeof EnContactRoute
+  '/en/faq': typeof EnFaqRoute
+  '/en/founder': typeof EnFounderRoute
+  '/en/packages': typeof EnPackagesRoute
+  '/en/privacy': typeof EnPrivacyRoute
+  '/en/refund-policy': typeof EnRefundPolicyRoute
+  '/en/request-quote': typeof EnRequestQuoteRoute
+  '/en/roi-calculator': typeof EnRoiCalculatorRoute
+  '/en/subscription-policy': typeof EnSubscriptionPolicyRoute
+  '/en/terms': typeof EnTermsRoute
+  '/en/verification': typeof EnVerificationRoute
+  '/industries/$slug': typeof IndustriesSlugRoute
+  '/services/$slug': typeof ServicesSlugRoute
+  '/en/': typeof EnIndexRoute
+  '/industries/': typeof IndustriesIndexRoute
+  '/services/': typeof ServicesIndexRoute
+  '/en/industries/$slug': typeof EnIndustriesSlugRoute
+  '/en/services/$slug': typeof EnServicesSlugRoute
+  '/en/industries/': typeof EnIndustriesIndexRoute
+  '/en/services/': typeof EnServicesIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/faq'
+    | '/founder'
+    | '/packages'
+    | '/privacy'
+    | '/refund-policy'
+    | '/request-quote'
+    | '/roi-calculator'
+    | '/subscription-policy'
+    | '/terms'
+    | '/verification'
+    | '/en/about'
+    | '/en/contact'
+    | '/en/faq'
+    | '/en/founder'
+    | '/en/packages'
+    | '/en/privacy'
+    | '/en/refund-policy'
+    | '/en/request-quote'
+    | '/en/roi-calculator'
+    | '/en/subscription-policy'
+    | '/en/terms'
+    | '/en/verification'
+    | '/industries/$slug'
+    | '/services/$slug'
+    | '/en/'
+    | '/industries/'
+    | '/services/'
+    | '/en/industries/$slug'
+    | '/en/services/$slug'
+    | '/en/industries/'
+    | '/en/services/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/faq'
+    | '/founder'
+    | '/packages'
+    | '/privacy'
+    | '/refund-policy'
+    | '/request-quote'
+    | '/roi-calculator'
+    | '/subscription-policy'
+    | '/terms'
+    | '/verification'
+    | '/en/about'
+    | '/en/contact'
+    | '/en/faq'
+    | '/en/founder'
+    | '/en/packages'
+    | '/en/privacy'
+    | '/en/refund-policy'
+    | '/en/request-quote'
+    | '/en/roi-calculator'
+    | '/en/subscription-policy'
+    | '/en/terms'
+    | '/en/verification'
+    | '/industries/$slug'
+    | '/services/$slug'
+    | '/en'
+    | '/industries'
+    | '/services'
+    | '/en/industries/$slug'
+    | '/en/services/$slug'
+    | '/en/industries'
+    | '/en/services'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/faq'
+    | '/founder'
+    | '/packages'
+    | '/privacy'
+    | '/refund-policy'
+    | '/request-quote'
+    | '/roi-calculator'
+    | '/subscription-policy'
+    | '/terms'
+    | '/verification'
+    | '/en/about'
+    | '/en/contact'
+    | '/en/faq'
+    | '/en/founder'
+    | '/en/packages'
+    | '/en/privacy'
+    | '/en/refund-policy'
+    | '/en/request-quote'
+    | '/en/roi-calculator'
+    | '/en/subscription-policy'
+    | '/en/terms'
+    | '/en/verification'
+    | '/industries/$slug'
+    | '/services/$slug'
+    | '/en/'
+    | '/industries/'
+    | '/services/'
+    | '/en/industries/$slug'
+    | '/en/services/$slug'
+    | '/en/industries/'
+    | '/en/services/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  ContactRoute: typeof ContactRoute
+  FaqRoute: typeof FaqRoute
+  FounderRoute: typeof FounderRoute
+  PackagesRoute: typeof PackagesRoute
+  PrivacyRoute: typeof PrivacyRoute
+  RefundPolicyRoute: typeof RefundPolicyRoute
+  RequestQuoteRoute: typeof RequestQuoteRoute
+  RoiCalculatorRoute: typeof RoiCalculatorRoute
+  SubscriptionPolicyRoute: typeof SubscriptionPolicyRoute
+  TermsRoute: typeof TermsRoute
+  VerificationRoute: typeof VerificationRoute
+  EnAboutRoute: typeof EnAboutRoute
+  EnContactRoute: typeof EnContactRoute
+  EnFaqRoute: typeof EnFaqRoute
+  EnFounderRoute: typeof EnFounderRoute
+  EnPackagesRoute: typeof EnPackagesRoute
+  EnPrivacyRoute: typeof EnPrivacyRoute
+  EnRefundPolicyRoute: typeof EnRefundPolicyRoute
+  EnRequestQuoteRoute: typeof EnRequestQuoteRoute
+  EnRoiCalculatorRoute: typeof EnRoiCalculatorRoute
+  EnSubscriptionPolicyRoute: typeof EnSubscriptionPolicyRoute
+  EnTermsRoute: typeof EnTermsRoute
+  EnVerificationRoute: typeof EnVerificationRoute
+  IndustriesSlugRoute: typeof IndustriesSlugRoute
+  ServicesSlugRoute: typeof ServicesSlugRoute
+  EnIndexRoute: typeof EnIndexRoute
+  IndustriesIndexRoute: typeof IndustriesIndexRoute
+  ServicesIndexRoute: typeof ServicesIndexRoute
+  EnIndustriesSlugRoute: typeof EnIndustriesSlugRoute
+  EnServicesSlugRoute: typeof EnServicesSlugRoute
+  EnIndustriesIndexRoute: typeof EnIndustriesIndexRoute
+  EnServicesIndexRoute: typeof EnServicesIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +481,275 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/founder': {
+      id: '/founder'
+      path: '/founder'
+      fullPath: '/founder'
+      preLoaderRoute: typeof FounderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/packages': {
+      id: '/packages'
+      path: '/packages'
+      fullPath: '/packages'
+      preLoaderRoute: typeof PackagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/refund-policy': {
+      id: '/refund-policy'
+      path: '/refund-policy'
+      fullPath: '/refund-policy'
+      preLoaderRoute: typeof RefundPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/request-quote': {
+      id: '/request-quote'
+      path: '/request-quote'
+      fullPath: '/request-quote'
+      preLoaderRoute: typeof RequestQuoteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/roi-calculator': {
+      id: '/roi-calculator'
+      path: '/roi-calculator'
+      fullPath: '/roi-calculator'
+      preLoaderRoute: typeof RoiCalculatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/subscription-policy': {
+      id: '/subscription-policy'
+      path: '/subscription-policy'
+      fullPath: '/subscription-policy'
+      preLoaderRoute: typeof SubscriptionPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/verification': {
+      id: '/verification'
+      path: '/verification'
+      fullPath: '/verification'
+      preLoaderRoute: typeof VerificationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/': {
+      id: '/en/'
+      path: '/en'
+      fullPath: '/en/'
+      preLoaderRoute: typeof EnIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/about': {
+      id: '/en/about'
+      path: '/en/about'
+      fullPath: '/en/about'
+      preLoaderRoute: typeof EnAboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/contact': {
+      id: '/en/contact'
+      path: '/en/contact'
+      fullPath: '/en/contact'
+      preLoaderRoute: typeof EnContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/faq': {
+      id: '/en/faq'
+      path: '/en/faq'
+      fullPath: '/en/faq'
+      preLoaderRoute: typeof EnFaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/founder': {
+      id: '/en/founder'
+      path: '/en/founder'
+      fullPath: '/en/founder'
+      preLoaderRoute: typeof EnFounderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/packages': {
+      id: '/en/packages'
+      path: '/en/packages'
+      fullPath: '/en/packages'
+      preLoaderRoute: typeof EnPackagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/privacy': {
+      id: '/en/privacy'
+      path: '/en/privacy'
+      fullPath: '/en/privacy'
+      preLoaderRoute: typeof EnPrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/refund-policy': {
+      id: '/en/refund-policy'
+      path: '/en/refund-policy'
+      fullPath: '/en/refund-policy'
+      preLoaderRoute: typeof EnRefundPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/request-quote': {
+      id: '/en/request-quote'
+      path: '/en/request-quote'
+      fullPath: '/en/request-quote'
+      preLoaderRoute: typeof EnRequestQuoteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/roi-calculator': {
+      id: '/en/roi-calculator'
+      path: '/en/roi-calculator'
+      fullPath: '/en/roi-calculator'
+      preLoaderRoute: typeof EnRoiCalculatorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/subscription-policy': {
+      id: '/en/subscription-policy'
+      path: '/en/subscription-policy'
+      fullPath: '/en/subscription-policy'
+      preLoaderRoute: typeof EnSubscriptionPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/terms': {
+      id: '/en/terms'
+      path: '/en/terms'
+      fullPath: '/en/terms'
+      preLoaderRoute: typeof EnTermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/verification': {
+      id: '/en/verification'
+      path: '/en/verification'
+      fullPath: '/en/verification'
+      preLoaderRoute: typeof EnVerificationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/industries/': {
+      id: '/industries/'
+      path: '/industries'
+      fullPath: '/industries/'
+      preLoaderRoute: typeof IndustriesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/industries/$slug': {
+      id: '/industries/$slug'
+      path: '/industries/$slug'
+      fullPath: '/industries/$slug'
+      preLoaderRoute: typeof IndustriesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/': {
+      id: '/services/'
+      path: '/services'
+      fullPath: '/services/'
+      preLoaderRoute: typeof ServicesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/$slug': {
+      id: '/services/$slug'
+      path: '/services/$slug'
+      fullPath: '/services/$slug'
+      preLoaderRoute: typeof ServicesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/industries/': {
+      id: '/en/industries/'
+      path: '/en/industries'
+      fullPath: '/en/industries/'
+      preLoaderRoute: typeof EnIndustriesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/industries/$slug': {
+      id: '/en/industries/$slug'
+      path: '/en/industries/$slug'
+      fullPath: '/en/industries/$slug'
+      preLoaderRoute: typeof EnIndustriesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/services/': {
+      id: '/en/services/'
+      path: '/en/services'
+      fullPath: '/en/services/'
+      preLoaderRoute: typeof EnServicesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/services/$slug': {
+      id: '/en/services/$slug'
+      path: '/en/services/$slug'
+      fullPath: '/en/services/$slug'
+      preLoaderRoute: typeof EnServicesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  ContactRoute: ContactRoute,
+  FaqRoute: FaqRoute,
+  FounderRoute: FounderRoute,
+  PackagesRoute: PackagesRoute,
+  PrivacyRoute: PrivacyRoute,
+  RefundPolicyRoute: RefundPolicyRoute,
+  RequestQuoteRoute: RequestQuoteRoute,
+  RoiCalculatorRoute: RoiCalculatorRoute,
+  SubscriptionPolicyRoute: SubscriptionPolicyRoute,
+  TermsRoute: TermsRoute,
+  VerificationRoute: VerificationRoute,
+  EnAboutRoute: EnAboutRoute,
+  EnContactRoute: EnContactRoute,
+  EnFaqRoute: EnFaqRoute,
+  EnFounderRoute: EnFounderRoute,
+  EnPackagesRoute: EnPackagesRoute,
+  EnPrivacyRoute: EnPrivacyRoute,
+  EnRefundPolicyRoute: EnRefundPolicyRoute,
+  EnRequestQuoteRoute: EnRequestQuoteRoute,
+  EnRoiCalculatorRoute: EnRoiCalculatorRoute,
+  EnSubscriptionPolicyRoute: EnSubscriptionPolicyRoute,
+  EnTermsRoute: EnTermsRoute,
+  EnVerificationRoute: EnVerificationRoute,
+  IndustriesSlugRoute: IndustriesSlugRoute,
+  ServicesSlugRoute: ServicesSlugRoute,
+  EnIndexRoute: EnIndexRoute,
+  IndustriesIndexRoute: IndustriesIndexRoute,
+  ServicesIndexRoute: ServicesIndexRoute,
+  EnIndustriesSlugRoute: EnIndustriesSlugRoute,
+  EnServicesSlugRoute: EnServicesSlugRoute,
+  EnIndustriesIndexRoute: EnIndustriesIndexRoute,
+  EnServicesIndexRoute: EnServicesIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

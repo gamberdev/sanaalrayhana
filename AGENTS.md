@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Bilingual routing: Arabic pages live at the root path and English at `/en/...`; each public page has a thin route file per language that renders a shared component from `src/components/pages`. Why: SEO-friendly localized URLs with one implementation per page.
+- Language comes from the URL (`useLang` / `useT`), never from storage. Link between public pages with `LLink`, `ServiceLink`, `IndustryLink`. Why: SSR renders the right `lang`/`dir` with no hydration mismatch.
+- Use logical Tailwind utilities (`ms-`, `ps-`, `text-start`, `border-s`) and `rtl:` variants. Why: every page renders in both RTL and LTR.
+- Money is stored and computed in integer halalas; format with `formatSar`. Why: avoids rounding errors.
+- Business details, packages, prices and verification state are read from the database through `siteConfigQuery`; marketing copy lives in `src/content`. Why: administrator-configurable facts must not be hard-coded.
+- Private tables (leads, messages, consent) have no anon/authenticated access; write them from `*.server.ts` helpers. Why: visitors must never read submissions.
