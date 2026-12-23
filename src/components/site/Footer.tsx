@@ -68,7 +68,9 @@ export function Footer() {
           </ul>
         </div>
         <div>
-          <h2 className="mb-4 text-sm font-semibold text-gold">{t("بيانات المنشأة", "Business information")}</h2>
+          <h2 className="mb-4 text-sm font-semibold text-gold">
+            {t("بيانات المنشأة", "Business information")}
+          </h2>
           <ul className="space-y-2 text-sm text-navy-muted">
             <li className="text-navy-foreground">{lang === "ar" ? b.legalNameAr : b.nameEn}</li>
             {b.registrationNumber && (
@@ -77,27 +79,37 @@ export function Footer() {
                 <span dir="ltr">{b.registrationNumber}</span>
               </li>
             )}
-            {licensedActivities.map((a) => (
-              <li key={a.code}>
-                <span dir="ltr">{a.code}</span> · {tl(a.name)}
-              </li>
-            ))}
+            {licensedActivities
+              .filter((a) => a.code !== "620216")
+              .map((a) => (
+                <li key={a.code}>
+                  <span dir="ltr">{a.code}</span> · {tl(a.name)}
+                </li>
+              ))}
             {(city || address) && (
               <li className="flex items-start gap-2">
                 <MapPin className="mt-0.5 size-4 shrink-0" aria-hidden="true" />
-                <span>{[address, city, t("المملكة العربية السعودية", "Saudi Arabia")].filter(Boolean).join(t("، ", ", "))}</span>
+                <span>
+                  {[address, city, t("المملكة العربية السعودية", "Saudi Arabia")]
+                    .filter(Boolean)
+                    .join(t("، ", ", "))}
+                </span>
               </li>
             )}
             {b.phone && (
               <li className="flex items-center gap-2">
                 <Phone className="size-4 shrink-0" aria-hidden="true" />
-                <a href={`tel:${b.phone}`} dir="ltr" className="hover:text-navy-foreground">{b.phone}</a>
+                <a href={`tel:${b.phone}`} dir="ltr" className="hover:text-navy-foreground">
+                  {b.phone}
+                </a>
               </li>
             )}
             {b.email && (
               <li className="flex items-center gap-2">
                 <Mail className="size-4 shrink-0" aria-hidden="true" />
-                <a href={`mailto:${b.email}`} dir="ltr" className="hover:text-navy-foreground">{b.email}</a>
+                <a href={`mailto:${b.email}`} dir="ltr" className="hover:text-navy-foreground">
+                  {b.email}
+                </a>
               </li>
             )}
           </ul>
@@ -121,7 +133,8 @@ export function Footer() {
       <div className="border-t border-navy-foreground/10">
         <div className="container-site flex flex-col gap-2 py-5 text-xs text-navy-muted sm:flex-row sm:items-center sm:justify-between">
           <span>
-            © <span dir="ltr">2026</span> {lang === "ar" ? b.legalNameAr : b.nameEn}. {t("جميع الحقوق محفوظة.", "All rights reserved.")}
+            © <span dir="ltr">2026</span> {lang === "ar" ? b.legalNameAr : b.nameEn}.{" "}
+            {t("جميع الحقوق محفوظة.", "All rights reserved.")}
           </span>
           <LLink to="/verification" className="hover:text-navy-foreground">
             {t("حالة توثيق التجارة الإلكترونية", "E-commerce verification status")}
